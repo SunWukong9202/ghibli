@@ -1,2 +1,8 @@
-<h1>Nombre completo</h1>
-<app-films-list></app-films-list>
+<h1>Azahel Santiago Aguilera Aguilar</h1>
+<app-actions
+(deleteAll)="forwardAction('delete-all')"
+(reload)="forwardAction('reload')"
+(orderAsc)="forwardAction('order-asc')"
+(invert)="forwardAction('invert')"
+/>
+<app-films-list [action]="action"></app-films-list>

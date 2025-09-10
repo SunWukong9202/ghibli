@@ -4,7 +4,7 @@ import { FilmsList } from "./components/films-list/films-list";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, FilmsList, RouterLink, RouterLinkActive],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
